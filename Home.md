@@ -4,7 +4,7 @@ You can access the latest build of the experience at https://cloud-cathedral-77-
 
 # Artist References Research
 
-## Jay Tholen
+## Jay Tholen & Hypnospace Outlaw
 
 _The past_
 
@@ -17,3 +17,5 @@ My project, Cloud Cathedral 77, also makes uses of an existing UI design or a "f
 _The future_
 
 The primary interaction in Hypnospace Outlaw is to ban illegal content, and it may very well be the same in Cloud Cathedral 77 (e.g., a similar mechanic of "administrative nature"). The difference may be in the language of network or connectivity - whereas early net art personal pages emphasized _slow_, personal expression, late art social media encourages _rapid_ content production instead (more so with AI nowadays). This tension between the need to create public, popular myths (mythopoeia), indeed the myth of self-control, and indeed also the myth of controlled desire to belong to a relevant, profitable, shared discussion, and the consequences that follow these myths, are utilized to experiment with digital interactive narrative and storytelling, and are part of all of which could lead to interesting game design situations and artistic possibilities in my project.
+
+To be continued.
