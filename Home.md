@@ -1,6 +1,6 @@
 Welcome to the cloud-cathedral-77 wiki!
 
-You can access the latest build of the experience at https://cloud-cathedral-77-h9h9m4tuv-sylvaintran.vercel.app/
+You can access the latest build of the experience at https://cloud-cathedral-77-22s1.vercel.app/
 
 # Contemporary work reference
 
