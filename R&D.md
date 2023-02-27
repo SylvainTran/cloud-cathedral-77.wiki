@@ -1,11 +1,31 @@
-# Aesop's Fables
-<->
+# Concept Stack
 
-# GPT-3
-<->
+./ Mythopoeia
+- <->
 
-# Angular
-<->
+./ Aesop's Fables
+- <->
 
-# Three.js
-<->
+./ Form and Structure in Drama
+- <->
+
+./ The Cathedral
+- <->
+
+./ Database as a new media (Lev Manovich)
+- <->
+
+# Tech Stack
+
+./ GPT-3
+- <->
+
+./ Angular
+- <->
+
+./ Three.js
+- <->
+
+./ Green Socks / Magic Scrol
+- <->
+
