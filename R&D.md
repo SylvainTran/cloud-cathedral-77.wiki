@@ -26,6 +26,6 @@
 ./ Three.js
 - <->
 
-./ Green Socks / Magic Scrol
+./ Green Socks / Magic Scroll
 - <->
 
