@@ -4,17 +4,20 @@ Process:
 
 - 1./ Concept 1
 - 2./ Iteration 1
+        - Deliverable: Figma prototype
 - 3./ Feedback 1
 	- 3.5/ Fred (Natural cathedral), Pr. Todd, Database as a new media Lev Manovich, Mythopoeia etc.
 
 - 4./ Concept 2
 - 5./ Iteration 2
+        - Deliverables: Figma prototype, Coded Website
 - 6./ Feedback 2
         - 6.5/ Bergler (dynamic posting), Lessard (comments), Vertical scrolling
 
 - 7./ Breakthrough
 - 8./ R&D (Aesop’s Fables (READ ALL 600 FABLES), The Form of Drama, GPT assistance for interpretation and production)
 - 9./ Iteration 3
+        - Deliverables: Figma prototype, Coded Website
 	- 9.5/ Paper prototype
 - 10./ Selection of 10-15 fables
 - 11./ Assemblage: Criteria is the core theme of cathedral, techno-spirituality and modern aesthetics/language, place of God +/ AI. Tone: romantic, poetic, funny, dramatic, reflective, playful, mysterious, moral…
