@@ -20,7 +20,7 @@ Process:
         - Deliverables: Figma prototype, Coded Website
 	- 9.5/ Paper prototype
 - 10./ Selection of 10-15 fables
-- 11./ Assemblage: Criteria is the core theme of cathedral, techno-spirituality and modern aesthetics/language, place of God +/ AI. Tone: romantic, poetic, funny, dramatic, reflective, playful, mysterious, moral…
+- 11./ Assemblage: Criteria is the core theme of cathedral, techno-spirituality and modern aesthetics/language, location/place of God +/ AI. Tone: romantic, poetic, funny, dramatic, reflective, playful, mysterious, moral…
 
 	- 12./ Deliverable: Fable Boarding / Plan -> Content of fables 3d posts, media, poems, etc.
 	- 13./ Twine Prototype for Fables?
