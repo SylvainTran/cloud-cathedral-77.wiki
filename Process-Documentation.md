@@ -1,4 +1,4 @@
-# Overview
+# Plan
 
 Process:
 
@@ -31,7 +31,7 @@ Process:
 	- 18./ Flavour
 	- 19./ Dynamic layer? Gamified layer?
 
-# Funding:
+# Funding
 - Used for GPT
 - Used for Replica AI
 - Used for website hosting fees and domain name
