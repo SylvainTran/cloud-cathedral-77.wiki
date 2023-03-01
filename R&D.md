@@ -20,6 +20,9 @@
 ./ GPT-3
 - <->
 
+./ DALL-E and/or StableDiffusion
+- <->
+
 ./ Angular
 - <->
 
