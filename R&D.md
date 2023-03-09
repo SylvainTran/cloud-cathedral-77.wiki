@@ -6,7 +6,7 @@
 ./ Aesop's Fables
 - <->
 
-./ Form and Structure in Drama
+./ Form and Meaning in Drama
 - <->
 
 ./ The Cathedral
@@ -20,7 +20,7 @@
 ./ GPT-3
 - <->
 
-./ DALL-E and/or StableDiffusion
+./ DALL-E and/or Midjourney or StableDiffusion
 - <->
 
 ./ Angular
