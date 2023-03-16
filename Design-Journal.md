@@ -1,3 +1,13 @@
 # Design Journal
 
-In-construction
+March 16th, 2023, 4:54 PM
+
+So I continued R&D with the fables, and experimented with the twine game to follow... I think I need to recenter.
+
+I think it'd be best if I only added AI generated content for the social media experiment and cut the 3d stuff?
+
+There is already a lot of "creative" content to play with for modern aesthetics.
+
+And another question remains: how related should the fables/experiences be, or should I leave that to the audience to decide for themselves?
+
+I think, though, that the "Cathedral" theme from the beginning of the game could be interesting to keep. It's representable in all the formats on the website (maybe less obviously in the social media stuff).
