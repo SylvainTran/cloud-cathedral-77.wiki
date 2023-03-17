@@ -1,6 +1,6 @@
 # Design Journal
 
-March 16th, 2023, 4:54 PM
+### March 16th, 2023, 4:54 PM
 
 So I continued R&D with the fables, and experimented with the twine game to follow... I think I need to recenter.
 
@@ -13,3 +13,15 @@ And another question remains: how related should the fables/experiences be, or s
 I think, though, that the "Cathedral" theme from the beginning of the game could be interesting to keep. It's representable in all the formats on the website (maybe less obviously in the social media stuff).
 
 I should probably go deeper in there and add more characters per fable if possible. I do want, however, to finish the twine game, too, for completion and to have the "big thing at the end" done. In some ways I feel this project has been about studying and preparing to create my own stuff, from translation to a bigger creative writing prompt. Like a writing portfolio/sandbox, too.
+
+### March 17th, 2023, 3:51 PM
+
+Email sent to Jonathan Lessard:
+
+Following our discussion and receiving a SPG fund, I expanded the ambition of it a bit and included DALL-E image generation and AI voice acting. I didn't use GPT-3/4 yet. The project sort of became a "playful tech translation of classics and... a series of text-based meditations on 'The Cathedral'". It's a collection of writing endeavors geared towards producing writing samples in different tones, but that all converge on a single theme.
+
+In thinking about who the user is... they are a person travelling inside the psychological structures of their own soul (The Cathedral). The Cathedral's myth is the ever-happening myth of a man's religious conversion to God. It refers to an interior state of mind (the metaphysical-psychological structures of identity and religion) and all the experience is divided in that structure's "floors":
+
+- F0 is the social media experiment we talked about (seems more about something related to the saying that nothing is new under the sun (i.e., today's social media content and object of politics are a diluted reflection of old fables, but where morals of old are concerned these might be missing in form today)
+- F1 is a twine game in progress
+- F2 is a 3d walking simulator/poetics in progress (not uploaded yet)
