@@ -43,3 +43,4 @@ I got feedback for the 3d cathedral in class. I am going to address them next we
 - Finish the poems (add those below f0 as well)
 - Add ending at the top
 - Add cheat codes
+- Tick decompression feedback for build
