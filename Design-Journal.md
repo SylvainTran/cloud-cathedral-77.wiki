@@ -25,3 +25,21 @@ In thinking about who the user is... they are a person travelling inside the psy
 - F0 is the social media experiment we talked about (seems more about something related to the saying that nothing is new under the sun (i.e., today's social media content and object of politics are a diluted reflection of old fables, but where morals of old are concerned these might be missing in form today)
 - F1 is a twine game in progress
 - F2 is a 3d walking simulator/poetics in progress (not uploaded yet)
+
+
+### Fri Apr 7, 2023
+
+I got feedback for the 3d cathedral in class. I am going to address them next week before delivery.
+
+- Add Atmospheric Sounds / gregorian chanting?
+- Consider windows build
+- For the social media experiment, remember to hide the scrollbars
+- Change the "d" to 'days'
+- Add like button?
+- Sprinkle more stuff related to SM
+- Finish twine game
+- Fix cathedral models
+- Match 3d skybox mood to the twine's blue fog
+- Finish the poems (add those below f0 as well)
+- Add ending at the top
+- Add cheat codes
