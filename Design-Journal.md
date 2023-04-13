@@ -54,6 +54,8 @@ Aside from Michael H's and Brad's crucial feedback last week on the issue of aud
 
 The precedents for this kind of game are: Firewatch and Stanley's Parable. I drew on the theme of religious freedom and tried to take advantage of something video games are good at: player agency and choice. The hope is that using player agency gives the theme of religious exploration a more meaningful and understandable sense.
 
+But where The Cathedral diverges from Firewatch is that it doesn't have a mission system and various tasks for the player to do - your only game choices are to go up, or down the Cathedral's floor. It's simple and unified in purpose - and the metaphor is working I think. It may lack subtlety, but that was not my concern as much as to open the discussion on things of God and religion. So it's a lot closer to Stanley's Parable, where your agency is much more about which rooms you go at the office, but it doesn't have the surrealistic and dystopian theme underlying. In Stanley's Parable, you also have much more interactions (binary choices, expressed through levers) and easter eggs, and the theme is also related (free-will in video games) but again pretty different from The Cathedral in focus. The Cathedral is about the personal journey of a man who died and who is seeking transformation or transcendence, in a nutshell.
+
 ### Wed, April 12th, 2023
 
 I presented the three installations and the game's teaser.
