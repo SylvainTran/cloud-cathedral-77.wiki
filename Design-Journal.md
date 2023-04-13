@@ -49,7 +49,8 @@ I got feedback for the 3d cathedral in class. I am going to address them next we
 
 The 3d representation of the Cathedral. It was originally only about walking up fifteen floors up (or down). However, I wanted to make the game more accessible and usable to a more general population (this required a more meditative attitude after all), so I decided to tweak the modality of the experience into a voice-acting heavy experience and direct the AI voice actors. @BRAD I needed to spend more credits for the SPG as well! 
 
-But really, why? Why add dozens of hours to the work? Again, I thought about the general experience. The Cathedral is after all a pretty complex subject, so I thought GUIDES would be a good idea. Guides on a tour, in the Cathedral.
+But really, why? Why add dozens of hours to the work? 
+Aside from Michael H's and Brad's crucial feedback last week on the issue of audio in the walking simulator, again, I thought about the general experience. The Cathedral is after all a pretty complex subject, so I thought GUIDES would be a good idea. Guides on a tour, in the Cathedral. I also love the filmic/cinematic approach.
 
 The precedents for this kind of game are: Firewatch and Stanley's Parable. I drew on the theme of religious freedom and tried to take advantage of something video games are good at: player agency and choice. The hope is that using player agency gives the theme of religious exploration a more meaningful and understandable sense.
 
