@@ -61,3 +61,7 @@ But where The Cathedral diverges from Firewatch is that it doesn't have a missio
 I presented the three installations and the game's teaser.
 
 I'm really not sure how the class received it (almost received no comments), but Brad said the British accent gave a comical tone to the second guide. I told him that was the purpose - the devil/antagonists portrayed as a humoristic figure/in tone is a common and chilling myth (E.g., Nordic god Loki, The Joker, etc.).
+
+The professor also asked if the walkie-talkie's buttons were interactive - no they aren't. But there's no need for now. The game has only one primary action: walking. And choosing. More would be distracting...
+
+The walkie anchors or grounds the player's attention and since they don't have a body, this is helpful. It also makes the experience more about the communication and relationship with the two guides seem more material. 
