@@ -44,3 +44,13 @@ I got feedback for the 3d cathedral in class. I am going to address them next we
 - Add ending at the top
 - Add cheat codes
 - Tick decompression feedback for build
+
+### Tue, April 11th, 2023
+
+The 3d representation of the Cathedral. It was originally only about walking up fifteen floors up (or down). However, I wanted to make the game more accessible and usable to a more general population (this required a more meditative attitude after all), so I decided to tweak the modality of the experience into a voice-acting heavy experience and direct the AI voice actors. @BRAD I needed to spend more credits for the SPG as well! 
+
+The precedents for this kind of game are: Firewatch and Stanley's Parable. I drew on the theme of religious freedom and tried to take advantage of something video games are good at: player agency and choice. The hope is that using player agency gives the theme of religious exploration a more meaningful and understandable sense.
+
+### Wed, April 12th, 2023
+
+I presented the three installations and the game's teaser.
