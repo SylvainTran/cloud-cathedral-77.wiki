@@ -59,3 +59,5 @@ But where The Cathedral diverges from Firewatch is that it doesn't have a missio
 ### Wed, April 12th, 2023
 
 I presented the three installations and the game's teaser.
+
+I'm really not sure how the class received it (almost received no comments), but Brad said the British accent gave a comical tone to the second guide. I told him that was the purpose - the devil/antagonists portrayed as a humoristic figure/in tone is a common and chilling myth (E.g., Nordic god Loki, The Joker, etc.).
