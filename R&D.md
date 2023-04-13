@@ -17,6 +17,9 @@
 
 # Tech Stack
 
+./ Replica Studios
+- I used this AI software to create voice acting. I cast certain voice actors based on their voice's prosody / personality. I directed the AI by editing the performances as needed. The software allows you to highlight certain passages in the sentence to change pitch, volume, and speed. I switched the voice actor's styles when possible to match the mood/emotions of the scene.
+
 ./ GPT-3/4
 - I ended not using this tool.
 
