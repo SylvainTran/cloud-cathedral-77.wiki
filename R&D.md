@@ -22,6 +22,7 @@
 
 ./ DALL-E and/or Midjourney or StableDiffusion
 - Used for some pics in F0/F1.
+- Used to generate The 3d Cathedral's layout.
 
 ./ Angular
 - Used for the website itself.
