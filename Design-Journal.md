@@ -1,3 +1,5 @@
+# See Process Dossier for the earlier journal entries
+
 # Design Journal
 
 ### March 16th, 2023, 4:54 PM
