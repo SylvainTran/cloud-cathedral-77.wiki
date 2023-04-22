@@ -1,13 +1,13 @@
-Welcome to the cloud-cathedral-77 wiki!
+# Three Cathedrals: One Liminal Space.
 
-The website for my studio is: 
+## The website for my studio is: 
 [Studio website](https://livre-noir-interactive.vercel.app)
 
-You can access the latest build of the experience at https://cloud-cathedral-77-22s1.vercel.app/
+### You can access the latest build of the experience from my studio or from https://cloud-cathedral-77-22s1.vercel.app/
 
-# Contemporary work reference
+## Contemporary work reference
 
-## Jay Tholen & Hypnospace Outlaw
+### Jay Tholen & Hypnospace Outlaw
 
 _The past_
 
@@ -23,8 +23,8 @@ The primary interaction in Hypnospace Outlaw is the ability to ban illegal conte
 
 To be continued.
 
-# Historical reference work
+## Historical reference work
 
-## Mythopoeia by J.R.R Tolkien
+### Mythopoeia by J.R.R Tolkien
 
 This is a lesser known work of Tolkien: https://www.tolkien.ro/text/JRR%20Tolkien%20-%20Mythopoeia.pdf in which we find an example and perhaps one of the first works of popular mythopoeia in the 20th century. I would say the connection to my project is in the style of the language, which I find of a kind of evocative beauty that contemporary poetry does not often wish to portray in style and tone. The reverence to the value of tradition, and indeed, the worth and importance of linear religious heritage is also rooted in the work, which I admire. And again, this is something I find very rarely in contemporary artwork. The long, linear ranting in the stanzas is interesting, and well, compared to social media posts, in which one post is unlikely to be the continuation of a previous post, this represents an important contrast. It begs the question of how myths unfold and sway in the perception of the beholder. The apposition of server-delivered content uncovers the language of first-in-first-out, of shortest-path algorithms and randomness in contemporary myth.
