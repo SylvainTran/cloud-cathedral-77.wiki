@@ -26,7 +26,7 @@ Process:
 	- 13./ Twine Prototype for Fables?
 	- 14./ Deliverable: First draft for text production/translation +/ GPT
 	- 15./ Deliverable: 3d production for posts
-- 16./ Deliverable: My own myth (~80-120k words including essays, and notations?)
+- 16./ Deliverable: My own myth in a 3d game
 - 17./ Iteration 4
 	- 18./ Flavour
 	- 19./ Dynamic layer? Gamified layer?
