@@ -1,8 +1,8 @@
 # Three Cathedrals: One Liminal Space.
 
-## [The website for my studio is](https://livre-noir-interactive.vercel.app)
+## [Click me to access the website for my studio](https://livre-noir-interactive.vercel.app)
 
-### [Direct link](https://cloud-cathedral-77-22s1.vercel.app)
+### [Click me for a direct link to the Cathedral](https://cloud-cathedral-77-22s1.vercel.app)
 
 ## Contemporary work reference
 
