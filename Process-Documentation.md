@@ -32,6 +32,4 @@ Process:
 	- 19./ Dynamic layer? Gamified layer?
 
 # Funding
-- Used for GPT
 - Used for Replica AI
-- Used for website hosting fees and domain name
