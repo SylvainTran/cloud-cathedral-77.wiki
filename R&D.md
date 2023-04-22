@@ -6,11 +6,14 @@
 ./ Aesop's Fables
 - Read around 200 fables (modern translation by Dr. Laura Gibbs).
 
-./ Form and Meaning in Drama
+./ Form and Meaning in Drama by H. D. F. Kitto (1960, Methuen & Co Ltd)
 - Page 222 discusses The Cathedral.
 
+./ Je veux voir Dieu (1956 by Editions du Carmel)
+- A random book that I found in my house about Saint Teresa's mystical spirituality. I'm reading it sometimes.
+
 ./ The Cathedral
-- I visited the Cathedral in downtown. I also frequented the Oratory's basilica several times during the work.
+- I visited the Marie-Reine-du-Monde Cathedral in downtown. I also frequented the Oratory's basilica several times during the work.
 
 ./ Database as a new media (Lev Manovich)
 - I read the first page.
@@ -21,7 +24,7 @@
 - I used this AI software to create voice acting. I cast certain voice actors based on their voice's prosody / personality. I directed the AI by editing the performances as needed. The software allows you to highlight certain passages in the sentence to change pitch, volume, and speed. I switched the voice actor's styles when possible to match the mood/emotions of the scene.
 
 ./ GPT-3/4
-- I ended not using this tool.
+- I ended up not using this tool.
 
 ./ DALL-E and/or Midjourney or StableDiffusion
 - Used for some pics in F0/F1.
